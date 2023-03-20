@@ -182,3 +182,18 @@ You can now open http://your_domain.com in your favorite web browser in order to
 install osticket on debian 11
 
 Confirm that all requirements are satisfied and click Continue.
+
+
+Now change the permission of ost-config.php to remove write access:
+
+chmod 0644 /var/www/html/osTicket/upload/include/ost-config.php
+
+Also, remove the setup directory:
+
+rm -rf /var/www/html/osTicket/upload/setup/
+
+That’s it! osTicket has been successfully installed on your Debian 11 server.
+
+Of course, you don’t have to install osTicket on Debian 11 if you use one of our managed VPS hosting services, in which case you can simply ask our expert Linux admins to install osTicket for you. They are available 24×7 and will take care of your request immediately.
+
+PS. If you liked this post on how to install osTicket on Debian 11, please share it with your friends on social networks or simply leave a reply below. Thanks.
